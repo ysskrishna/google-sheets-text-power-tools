@@ -709,3 +709,9 @@ h2 {
 .changelog-fallback {
   color: #b3261e;
 }
+
+/* Access box (homepage) */
+.access-box h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
