@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { siteBasePath } from '../../paths';
+import InstallLink from '../../components/InstallLink.astro';
+import { marketplaceUrl } from '../../links';
 
 const site = 'https://ysskrishna.github.io/google-sheets-text-power-tools';
 const pageUrl = `${site}/how-to/change-case.html`;
@@ -23,7 +25,11 @@ const ldJson = {
         'Change the case of selected cells in Google Sheets in one click with Text Power Tools, without nesting UPPER, LOWER, or PROPER formulas.',
       url: pageUrl,
       inLanguage: 'en',
-      tool: { '@type': 'HowToTool', name: 'Text Power Tools add-on for Google Sheets' },
+      tool: {
+        '@type': 'HowToTool',
+        name: 'Text Power Tools add-on for Google Sheets',
+        url: marketplaceUrl,
+      },
       step: [
         {
           '@type': 'HowToStep',
@@ -82,6 +88,8 @@ const ldJson = {
       SCREAMING_SNAKE_CASE, SCREAMING-KEBAB-CASE, and AlTeRnAtInG cAsE.
     </li>
   </ol>
+
+  <InstallLink />
 
   <figure class="how-to-figure">
     <img
