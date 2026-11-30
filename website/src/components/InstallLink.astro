@@ -1,0 +1,28 @@
+---
+import { marketplaceUrl } from '../links';
+
+interface Props {
+  /** Listing the link points to. Defaults to Text Power Tools. */
+  href?: string;
+  /** Add-on name used in the copy. Defaults to Text Power Tools. */
+  name?: string;
+}
+
+const { href = marketplaceUrl, name = 'Text Power Tools' } = Astro.props;
+---
+
+<p class="install-link">
+  Don't have {name} yet? It's free on the Google Workspace Marketplace.
+  <a href={href} rel="noopener noreferrer">Install {name}</a>
+</p>
+
+<style>
+  .install-link {
+    margin: 1.25rem 0;
+  }
+
+  .install-link a {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+</style>
