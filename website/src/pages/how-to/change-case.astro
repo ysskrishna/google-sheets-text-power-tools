@@ -57,7 +57,7 @@ const ldJson = {
 
 <BaseLayout
   title="How to change case in Google Sheets"
-  description="Change the case of cells in Google Sheets in one click with Text Power Tools, without nesting UPPER, LOWER, and PROPER formulas."
+  description="Change the case of cells in Google Sheets in one click, including title case and sentence case, without nesting UPPER, LOWER, and PROPER formulas."
   canonical={pageUrl}
   navKey="how-to-change-case"
   mainClass="site-main--inner"
@@ -83,11 +83,24 @@ const ldJson = {
     <li>Open the <strong>Text Power Tools</strong> menu and choose <strong>Start</strong>. The sidebar opens on the <strong>Case</strong> tab.</li>
     <li>
       Click the case you want. Each button applies its change to the selected cells right away, so there is no
-      Apply button. Common options are Sentence case, Capitalized Case, lower case, UPPER CASE, and iNVERT cASE.
+      Apply button. Common options are Sentence case, Capitalized Case (title case: every word starts with a capital), lower case, UPPER CASE, and iNVERT cASE.
       Advanced options include kebab-case, hyphen-case, dot.case, camelCase, PascalCase, snake_case,
       SCREAMING_SNAKE_CASE, SCREAMING-KEBAB-CASE, and AlTeRnAtInG cAsE.
     </li>
   </ol>
+
+  <h2>Title case vs sentence case</h2>
+  <p>
+    Google Sheets has <code>PROPER</code> for title case, but no formula for sentence case, where only the first
+    word of each sentence is capitalized. In Text Power Tools, click <strong>Capitalized Case</strong> for title
+    case or <strong>Sentence case</strong> for sentence case, and the selected cells change in place, with no helper
+    column.
+  </p>
+  <p>
+    Capitalized Case starts every word with a capital, including short words such as "of" and "the", and lowercases
+    the rest of each word. Sentence case lowercases the text, then capitalizes the first letter after each period,
+    question mark, exclamation mark, or line break.
+  </p>
 
   <InstallLink />
 
