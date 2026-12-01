@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { siteBasePath } from '../../paths';
+import InstallLink from '../../components/InstallLink.astro';
+import { marketplaceUrl } from '../../links';
+
+const site = 'https://ysskrishna.github.io/google-sheets-text-power-tools';
+const pageUrl = `${site}/how-to/remove-extra-spaces.html`;
+const screenshotUrl = `${site}/assets/store_screenshots/3.jpg`;
+
+const ldJson = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${site}/#website`,
+      name: 'Text Power Tools',
+      url: `${site}/`,
+    },
+    {
+      '@type': 'HowTo',
+      '@id': `${pageUrl}#howto`,
+      name: 'How to remove extra spaces in Google Sheets',
+      description:
+        'Remove leading and trailing spaces from many cells at once in Google Sheets with Text Power Tools, in place and without a helper column.',
+      url: pageUrl,
+      inLanguage: 'en',
+      tool: {
+        '@type': 'HowToTool',
+        name: 'Text Power Tools add-on for Google Sheets',
+        url: marketplaceUrl,
+      },
+      step: [
+        {
+          '@type': 'HowToStep',
+          position: 1,
+          name: 'Select the cells',
+          text: 'Select the cells you want to clean.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 2,
+          name: 'Open the Clean tab',
+          text: 'Open the Text Power Tools menu, choose Start, and click the Clean tab in the sidebar.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 3,
+          name: 'Click a trim option',
+          text: 'Under Whitespace, click Trim start, Trim end, or Trim both. The selected cells change right away.',
+        },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="How to remove extra spaces in Google Sheets"
+  description="Remove extra spaces at the start and end of many cells at once in Google Sheets, in place, with no helper column. Also covers the TRIM formula for double spaces."
+  canonical={pageUrl}
+  navKey="how-to-remove-extra-spaces"
+  mainClass="site-main--inner"
+  ogTitle="How to remove extra spaces in Google Sheets"
+  ogDescription="Remove leading and trailing spaces from many cells at once in Google Sheets, with no helper column."
+  ogUrl={pageUrl}
+  ogImage={screenshotUrl}
+  twitterCard="summary_large_image"
+  twitterImage={screenshotUrl}
+  ldJson={ldJson}
+>
+  <h1 class="page-title">How to remove extra spaces in Google Sheets</h1>
+
+  <p>
+    Data pasted from websites, PDFs, and other apps often carries spaces at the start or end of a cell. You cannot
+    see them, but they make <code>VLOOKUP</code>, <code>MATCH</code>, and duplicate checks miss values that look the
+    same. Text Power Tools removes them from the cells you select, in place, with no helper column.
+  </p>
+
+  <h2>Steps</h2>
+  <ol>
+    <li>Select the cells you want to clean.</li>
+    <li>
+      Open the <strong>Text Power Tools</strong> menu, choose <strong>Start</strong>, and click the
+      <strong>Clean</strong> tab in the sidebar.
+    </li>
+    <li>
+      Under <strong>Whitespace</strong>, click <strong>Trim start</strong>, <strong>Trim end</strong>, or
+      <strong>Trim both</strong>. Each button changes the selected cells right away, so there is no Apply button.
+    </li>
+  </ol>
+  <p>
+    Trimming removes spaces, tabs, line breaks, and non-breaking spaces at the start or end of each cell. Spaces
+    between words are left as they are. Cells that hold a formula are replaced with their trimmed result.
+  </p>
+
+  <h2>With the TRIM formula</h2>
+  <p>
+    <code>=TRIM(A2)</code> removes spaces at the start and end of the text and also turns runs of spaces between
+    words into a single space, which Text Power Tools does not do. It needs a helper column, and you then copy the
+    results and paste them back as values. Use it when your text has double spaces inside it.
+  </p>
+
+  <InstallLink />
+
+  <figure class="how-to-figure">
+    <img
+      src={`${siteBasePath}assets/store_screenshots/3.jpg`}
+      alt="Text Power Tools sidebar showing the Clean tab with Trim start, Trim end, and Trim both buttons"
+      width="1080"
+      height="1920"
+      loading="lazy"
+    />
+    <figcaption>The Clean tab in the Text Power Tools sidebar.</figcaption>
+  </figure>
+</BaseLayout>
+
+<style>
+  .how-to-figure {
+    margin: 1.5rem 0;
+    max-width: 22rem;
+  }
+
+  .how-to-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+</style>
