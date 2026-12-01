@@ -7,6 +7,8 @@
   --link: #0b57d0;
   --link-hover: #0842a0;
   --header-h: 3.5rem;
+  /* Rendered height of the sticky header (bar + safe-area inset + 1px border); anchors scroll below it. */
+  --header-offset: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 1px);
   --max-wide: 60rem;
   --radius: 8px;
 }
@@ -19,6 +21,11 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+/* Keep anchor targets clear of the sticky header (its height plus breathing room). */
+:is(h1, h2, h3, h4)[id] {
+  scroll-margin-top: calc(var(--header-offset) + 1.25rem);
 }
 
 body {
@@ -292,6 +299,11 @@ a:hover {
 }
 
 @media (max-width: 42rem) {
+  :root {
+    /* Compact header: vertical padding around the 2.75rem menu toggle, plus the 1px border. */
+    --header-offset: calc(max(0.5rem, env(safe-area-inset-top, 0px)) + 2.75rem + 0.5rem + 1px);
+  }
+
   body.site-nav-open-body {
     overflow: hidden;
   }
