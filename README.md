@@ -1,8 +1,8 @@
 # Text Power Tools for Google Sheets
 
-[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/text_power_tools/808208635694) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-text-power-tools/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/60-google-sheets-text-power-tools) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Text Power Tools — Examples Workbook](https://img.shields.io/badge/Text%20Power%20Tools%20%E2%80%94%20Examples%20Workbook-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1p-LPVYDIBFqkboDQUUswc8-F2ZEEDQ7jtP15WJ4dWSU/edit?usp=sharing) [![Text Power Tools blog](https://img.shields.io/badge/Text%20Power%20Tools%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-text-power-tools) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
+[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/text_power_tools/808208635694) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-text-power-tools/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/60-google-sheets-text-power-tools) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Text Power Tools - Examples Workbook](https://img.shields.io/badge/Text%20Power%20Tools%20--%20Examples%20Workbook-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1p-LPVYDIBFqkboDQUUswc8-F2ZEEDQ7jtP15WJ4dWSU/edit?usp=sharing) [![Text Power Tools blog](https://img.shields.io/badge/Text%20Power%20Tools%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-text-power-tools) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
-Text Power Tools is a Google Sheets add-on for cleaning and reshaping text directly in your spreadsheet. Select any range, open the sidebar, and apply case changes, insert or strip characters, or extract emails, URLs, dates, and more—without leaving the sheet.
+Text Power Tools is a Google Sheets add-on for cleaning and reshaping text directly in your spreadsheet. Select any range, open the sidebar, and apply case changes, insert or strip characters, or extract emails, URLs, dates, and more - without leaving the sheet.
 
 ## Getting started
 
@@ -18,10 +18,10 @@ Change capitalization and programmer-style naming in one click.
 
 **Common**
 
-- **Sentence case** — Capitalize the start of sentences.
-- **Capitalized Case** — First letter of each word uppercased.
+- **Sentence case** - Capitalize the start of sentences.
+- **Capitalized Case** - First letter of each word uppercased.
 - **lower case** / **UPPER CASE**
-- **iNVERT cASE** — Swap upper and lower case per character.
+- **iNVERT cASE** - Swap upper and lower case per character.
 
 **Advanced**
 
@@ -36,8 +36,8 @@ Programming-style cases split tokens from spaces, underscores, hyphens, dots, an
 
 Add or inject text without formulas.
 
-- **Add prefix** / **Add suffix** / **Add prefix and suffix** — Prepend, append, or both.
-- **Insert at position** — Insert a string at a **1-based** character index (position `1` is before the first character; use **length + 1** to append at the end).
+- **Add prefix** / **Add suffix** / **Add prefix and suffix** - Prepend, append, or both.
+- **Insert at position** - Insert a string at a **1-based** character index (position `1` is before the first character; use **length + 1** to append at the end).
 
 ### 3. Clean
 
@@ -49,7 +49,7 @@ Trim and filter characters using Unicode-aware rules where noted.
 
 **Keep / remove**
 
-- **Keep alphanumeric only** — Letters and numbers (Unicode categories `\p{L}` and `\p{N}`).
+- **Keep alphanumeric only** - Letters and numbers (Unicode categories `\p{L}` and `\p{N}`).
 - **Keep letters only** / **Keep digits only**
 - **Remove all digits**
 
@@ -68,13 +68,13 @@ Find patterns inside each cell and replace the cell’s contents with the matche
 - Phone numbers (flexible international-style pattern)
 - **#hashtags** and **@mentions** (Unicode-friendly; the hashtag preset may also match hex-like tokens such as `#FF5733`)
 - Dates: **MM/DD/YYYY**, **DD-MM-YYYY**, **YYYY-MM-DD** (pattern-based, not full calendar validation)
-- **24-hour time** — `HH:MM` with optional `:SS`
+- **24-hour time** - `HH:MM` with optional `:SS`
 
 **Options**
 
-- **Custom regex** — Your pattern; the add-on runs it with the global flag.
-- **Delimiter** — How to join multiple matches (leave empty for newline between matches).
-- **Unique matches only** — Deduplicate before joining.
+- **Custom regex** - Your pattern; the add-on runs it with the global flag.
+- **Delimiter** - How to join multiple matches (leave empty for newline between matches).
+- **Unique matches only** - Deduplicate before joining.
 
 ## Why Text Power Tools
 
@@ -118,7 +118,7 @@ If you find this project helpful:
 
 ## License
 
-TODO(siva): this repository has no LICENSE file yet, so the code is "all rights reserved" by default. Pick a license (the optional `0005-license.patch` adds MIT) and replace this line, e.g. with: MIT © [Y. Siva Sai Krishna](https://github.com/ysskrishna) — see [LICENSE](LICENSE) for details.
+TODO(siva): this repository has no LICENSE file yet, so the code is "all rights reserved" by default. Pick a license (the optional `0005-license.patch` adds MIT) and replace this line, e.g. with: MIT © [Y. Siva Sai Krishna](https://github.com/ysskrishna) - see [LICENSE](LICENSE) for details.
 
 ---
 
@@ -132,6 +132,6 @@ TODO(siva): this repository has no LICENSE file yet, so the code is "all rights 
   <a href="https://www.ysskrishna.space/products?category=google-workspace-add-ons">More Google Workspace add-ons</a> •
   <a href="https://www.ysskrishna.space/blog/tag/google-sheets-text-power-tools">Text Power Tools blog</a> •
   <a href="https://github.com/ysskrishna/google-sheets-text-power-tools">Repository</a> •
-  <a href="https://docs.google.com/spreadsheets/d/1p-LPVYDIBFqkboDQUUswc8-F2ZEEDQ7jtP15WJ4dWSU/edit?usp=sharing">Text Power Tools — Examples Workbook</a> •
+  <a href="https://docs.google.com/spreadsheets/d/1p-LPVYDIBFqkboDQUUswc8-F2ZEEDQ7jtP15WJ4dWSU/edit?usp=sharing">Text Power Tools - Examples Workbook</a> •
   <a href="https://github.com/ysskrishna/google-sheets-text-power-tools/issues">Report Issues</a>
 </p>
