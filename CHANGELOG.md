@@ -14,10 +14,10 @@ Change capitalization and programmer-style naming in one click.
 
 **Common**
 
-- **Sentence case** — Capitalize the start of sentences.
-- **Capitalized Case** — First letter of each word uppercased.
+- **Sentence case** - Capitalize the start of sentences.
+- **Capitalized Case** - First letter of each word uppercased.
 - **lower case** / **UPPER CASE**
-- **iNVERT cASE** — Swap upper and lower case per character.
+- **iNVERT cASE** - Swap upper and lower case per character.
 
 **Advanced**
 
@@ -32,8 +32,8 @@ Programming-style cases split tokens from spaces, underscores, hyphens, dots, an
 
 Add or inject text without formulas.
 
-- **Add prefix** / **Add suffix** / **Add prefix and suffix** — Prepend, append, or both.
-- **Insert at position** — Insert a string at a **1-based** character index (position `1` is before the first character; use **length + 1** to append at the end).
+- **Add prefix** / **Add suffix** / **Add prefix and suffix** - Prepend, append, or both.
+- **Insert at position** - Insert a string at a **1-based** character index (position `1` is before the first character; use **length + 1** to append at the end).
 
 ### 3. Clean
 
@@ -45,7 +45,7 @@ Trim and filter characters using Unicode-aware rules where noted.
 
 **Keep / remove**
 
-- **Keep alphanumeric only** — Letters and numbers (Unicode categories `\p{L}` and `\p{N}`).
+- **Keep alphanumeric only** - Letters and numbers (Unicode categories `\p{L}` and `\p{N}`).
 - **Keep letters only** / **Keep digits only**
 - **Remove all digits**
 
@@ -64,13 +64,13 @@ Find patterns inside each cell and replace the cell’s contents with the matche
 - Phone numbers (flexible international-style pattern)
 - **#hashtags** and **@mentions** (Unicode-friendly; the hashtag preset may also match hex-like tokens such as `#FF5733`)
 - Dates: **MM/DD/YYYY**, **DD-MM-YYYY**, **YYYY-MM-DD** (pattern-based, not full calendar validation)
-- **24-hour time** — `HH:MM` with optional `:SS`
+- **24-hour time** - `HH:MM` with optional `:SS`
 
 **Options**
 
-- **Custom regex** — Your pattern; the add-on runs it with the global flag.
-- **Delimiter** — How to join multiple matches (leave empty for newline between matches).
-- **Unique matches only** — Deduplicate before joining.
+- **Custom regex** - Your pattern; the add-on runs it with the global flag.
+- **Delimiter** - How to join multiple matches (leave empty for newline between matches).
+- **Unique matches only** - Deduplicate before joining.
 
 
 [1.0.0]: https://github.com/ysskrishna/google-sheets-text-power-tools
