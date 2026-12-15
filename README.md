@@ -6,9 +6,9 @@ Clean up messy text in Google Sheets™: change case to UPPER, lower or Proper C
 
 ## Getting started
 
-After installation, use the **Text Power Tools** menu in the spreadsheet menu bar and choose **Start**. The sidebar opens with four tabs: **Case**, **Insert**, **Clean**, and **Extract**. Select the cells you want to change, choose an action, and click **Apply**.
+After installation, use the **Text Power Tools** menu in the spreadsheet menu bar and choose **Start**. The sidebar opens with five tabs: **Case**, **Insert**, **Clean**, **Extract**, and **Split**. Select the cells you want to change, choose an action, and click **Apply**.
 
-Transforms run on the **active selection** and use each cell’s **displayed text** (what you see in the grid), then write the result back into those cells.
+Transforms run on the **active selection** and use each cell’s **displayed text** (what you see in the grid), then write the result back into those cells. **Split** is the exception: it writes its result to a new sheet and leaves your selection unchanged.
 
 ## Key features
 
@@ -65,6 +65,7 @@ Find patterns inside each cell and replace the cell’s contents with the matche
 
 - Email addresses
 - URLs (`http` / `https`)
+- **Link addresses (from linked text)** - The web address behind linked text, read from the cell’s links (several links in one cell are kept in order) and from `=HYPERLINK` formulas, rather than from the visible text.
 - Phone numbers (flexible international-style pattern)
 - **#hashtags** and **@mentions** (Unicode-friendly; the hashtag preset may also match hex-like tokens such as `#FF5733`)
 - Dates: **MM/DD/YYYY**, **DD-MM-YYYY**, **YYYY-MM-DD** (pattern-based, not full calendar validation)
@@ -75,6 +76,27 @@ Find patterns inside each cell and replace the cell’s contents with the matche
 - **Custom regex** - Your pattern; the add-on runs it with the global flag.
 - **Delimiter** - How to join multiple matches (leave empty for newline between matches).
 - **Unique matches only** - Deduplicate before joining.
+
+### 5. Split
+
+Split a column with several lines (or comma-separated items) into rows and repeat the other columns on each row.
+
+Select your whole table, enter the column letter, and click **Split into a new sheet**. Each item in that column gets its own row, and the other columns are copied onto every new row. The result goes to a new sheet named after the original with ` (split)` added, so your data is not changed.
+
+**Split at**
+
+- **New line (several lines in a cell)** (default)
+- **Comma**
+- **Semicolon**
+- **Custom text** - Split at any text you enter in **Split at this text** (for example `|` or `/`).
+
+**Options**
+
+- **Column to split** - The column letter, for example `B`; it must be inside your selection.
+- **First row is a header** (on by default) - Keep the first row once at the top instead of splitting it.
+- **Trim spaces and skip empty items** (on by default) - Trim each item and drop empty ones.
+
+Only text cells are split; numbers, dates and checkboxes keep their value, and formulas are copied as their results.
 
 ## Why Text Power Tools
 
