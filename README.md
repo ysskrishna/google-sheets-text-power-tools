@@ -1,8 +1,8 @@
-# Text Power Tools for Google Sheets
+# Text Power Tools - Change Case & Clean Text
 
-[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/text_power_tools/808208635694) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-text-power-tools/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/60-google-sheets-text-power-tools) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Text Power Tools - Examples Workbook](https://img.shields.io/badge/Text%20Power%20Tools%20--%20Examples%20Workbook-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1p-LPVYDIBFqkboDQUUswc8-F2ZEEDQ7jtP15WJ4dWSU/edit?usp=sharing) [![Text Power Tools blog](https://img.shields.io/badge/Text%20Power%20Tools%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-text-power-tools) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
+[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/text_power_tools_change_case_clean_text/808208635694) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-text-power-tools/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/google-sheets-text-power-tools) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Text Power Tools - Examples Workbook](https://img.shields.io/badge/Text%20Power%20Tools%20--%20Examples%20Workbook-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1p-LPVYDIBFqkboDQUUswc8-F2ZEEDQ7jtP15WJ4dWSU/edit?usp=sharing) [![Text Power Tools blog](https://img.shields.io/badge/Text%20Power%20Tools%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-text-power-tools) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
-Text Power Tools is a Google Sheets add-on for cleaning and reshaping text directly in your spreadsheet. Select any range, open the sidebar, and apply case changes, insert or strip characters, or extract emails, URLs, dates, and more - without leaving the sheet.
+Clean up messy text in Google Sheets™: change case to UPPER, lower or Proper Case, trim spaces, add a prefix or suffix, extract emails, URLs and phone numbers, and split a cell into rows.
 
 ## Getting started
 
@@ -126,9 +126,9 @@ TODO(siva): this repository has no LICENSE file yet, so the code is "all rights 
   <a href="https://github.com/ysskrishna">Author's GitHub</a> •
   <a href="https://linkedin.com/in/ysskrishna">Author's LinkedIn</a> •
   <a href="https://ysskrishna.space">Author's site</a> •
-  <a href="https://workspace.google.com/marketplace/app/text_power_tools/808208635694">Add to Google Sheets</a> •
+  <a href="https://workspace.google.com/marketplace/app/text_power_tools_change_case_clean_text/808208635694">Add to Google Sheets</a> •
   <a href="https://ysskrishna.github.io/google-sheets-text-power-tools/">Documentation</a> •
-  <a href="https://www.ysskrishna.space/products/60-google-sheets-text-power-tools">Product page</a> •
+  <a href="https://www.ysskrishna.space/products/google-sheets-text-power-tools">Product page</a> •
   <a href="https://www.ysskrishna.space/products?category=google-workspace-add-ons">More Google Workspace add-ons</a> •
   <a href="https://www.ysskrishna.space/blog/tag/google-sheets-text-power-tools">Text Power Tools blog</a> •
   <a href="https://github.com/ysskrishna/google-sheets-text-power-tools">Repository</a> •
